@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sun Aug  2 01:24:30 2026
+# Process ID         : 214199
+# Current directory  : /home/hernan/Documents/MarsupialRF/B210_Project_Firmwire_2026_new
+# Command line       : vivado -mode tcl
+# Log file           : /home/hernan/Documents/MarsupialRF/B210_Project_Firmwire_2026_new/vivado.log
+# Journal file       : /home/hernan/Documents/MarsupialRF/B210_Project_Firmwire_2026_new/vivado.jou
+# Running On         : hernan-ubuntu-vm
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
+# CPU Frequency      : 3392.292 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 10423 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 19013 MB
+# Available Virtual  : 18071 MB
+#-----------------------------------------------------------
+xit

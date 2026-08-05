@@ -1,0 +1,679 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Aug  5 01:18:01 2026
+| Host         : hernan-ubuntu-vm running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_methodology -file reports/post_synth_methodology.rpt
+| Design       : b200
+| Device       : xc7k325tffg676-2
+| Speed File   : -2
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: b200
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 126
++-----------+----------+--------------------------------------------+--------+
+| Rule      | Severity | Description                                | Checks |
++-----------+----------+--------------------------------------------+--------+
+| CKBF-1    | Warning  | connects_I_driver_BUFR                     | 1      |
+| LUTAR-1   | Warning  | LUT drives async reset alert               | 1      |
+| SYNTH-6   | Warning  | Timing of a RAM block might be sub-optimal | 8      |
+| TIMING-9  | Warning  | Unknown CDC Logic                          | 1      |
+| TIMING-10 | Warning  | Missing property on synchronizer           | 1      |
+| TIMING-18 | Warning  | Missing input or output delay              | 49     |
+| TIMING-20 | Warning  | Non-clocked latch                          | 64     |
+| LATCH-1   | Advisory | Existing latches in the design             | 1      |
++-----------+----------+--------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+CKBF-1#1 Warning
+connects_I_driver_BUFR  
+The BUFGCTRL cell b200_io_i0/BUFGMUX_inst I1 pin is driven by a BUFR cell b200_io_i0/BUFR_inst. For 7-Series devices, this is not a recommended clock topology. Please analyze your clock network and remove the BUFR to BUFGCTRL cascade.
+Related violations: <none>
+
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell clocks_ready_count[0]_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) clocks_ready_count_reg[0]/CLR, clocks_ready_count_reg[10]/CLR,
+clocks_ready_count_reg[11]/CLR, clocks_ready_count_reg[12]/CLR,
+clocks_ready_count_reg[13]/CLR, clocks_ready_count_reg[14]/CLR,
+clocks_ready_count_reg[15]/CLR, clocks_ready_count_reg[1]/CLR,
+clocks_ready_count_reg[2]/CLR, clocks_ready_count_reg[3]/CLR,
+clocks_ready_count_reg[4]/CLR, clocks_ready_count_reg[5]/CLR,
+clocks_ready_count_reg[6]/CLR, clocks_ready_count_reg[7]/CLR,
+clocks_ready_count_reg[8]/CLR (the first 15 of 17 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+SYNTH-6#1 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance slave_fifo32/gpif2_to_fifo64_ctrl/min_read_buff/ram/impl/ram_reg_0, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#2 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance slave_fifo32/gpif2_to_fifo64_ctrl/min_read_buff/ram/impl/ram_reg_1, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#3 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance slave_fifo32/gpif2_to_fifo64_ctrl/min_read_buff/ram/impl/ram_reg_2, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#4 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance slave_fifo32/gpif2_to_fifo64_ctrl/min_read_buff/ram/impl/ram_reg_3, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#5 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance slave_fifo32/gpif2_to_fifo64_tx/min_read_buff/ram/impl/ram_reg_0, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#6 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance slave_fifo32/gpif2_to_fifo64_tx/min_read_buff/ram/impl/ram_reg_1, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#7 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance slave_fifo32/gpif2_to_fifo64_tx/min_read_buff/ram/impl/ram_reg_2, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#8 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance slave_fifo32/gpif2_to_fifo64_tx/min_read_buff/ram/impl/ram_reg_3, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+TIMING-9#1 Warning
+Unknown CDC Logic  
+One or more asynchronous Clock Domain Crossing has been detected between 2 clock domains through a set_false_path or a set_clock_groups or set_max_delay -datapath_only constraint but no double-registers logic synchronizer has been found on the side of the capture clock. It is recommended to run report_cdc for a complete and detailed CDC coverage. Please consider using XPM_CDC to avoid Critical severities
+Related violations: <none>
+
+TIMING-10#1 Warning
+Missing property on synchronizer  
+One or more logic synchronizer has been detected between 2 clock domains but the synchronizer does not have the property ASYNC_REG defined on one or both registers. It is recommended to run report_cdc for a complete and detailed CDC coverage
+Related violations: <none>
+
+TIMING-18#1 Warning
+Missing input or output delay  
+An input delay is missing on FPGA_RXD0 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An input delay is missing on FPGA_TXD0 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An input delay is missing on GPIF_CTL9 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#4 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[0] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#5 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[10] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#6 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[11] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#7 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[1] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#8 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[2] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#9 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[3] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#10 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[4] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#11 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[5] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#12 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[6] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#13 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[7] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#14 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[8] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#15 Warning
+Missing input or output delay  
+An input delay is missing on rx_codec_d[9] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#16 Warning
+Missing input or output delay  
+An input delay is missing on rx_frame_p relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#17 Warning
+Missing input or output delay  
+An output delay is missing on FPGA_RXD0 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#18 Warning
+Missing input or output delay  
+An output delay is missing on FPGA_TXD0 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#19 Warning
+Missing input or output delay  
+An output delay is missing on LED_CLK_R relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#20 Warning
+Missing input or output delay  
+An output delay is missing on LED_RX1 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#21 Warning
+Missing input or output delay  
+An output delay is missing on LED_RX2 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#22 Warning
+Missing input or output delay  
+An output delay is missing on LED_TXRX1_RX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#23 Warning
+Missing input or output delay  
+An output delay is missing on LED_TXRX1_TX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#24 Warning
+Missing input or output delay  
+An output delay is missing on LED_TXRX2_RX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#25 Warning
+Missing input or output delay  
+An output delay is missing on LED_TXRX2_TX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#26 Warning
+Missing input or output delay  
+An output delay is missing on SFDX1_RX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#27 Warning
+Missing input or output delay  
+An output delay is missing on SFDX1_TX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#28 Warning
+Missing input or output delay  
+An output delay is missing on SFDX2_RX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#29 Warning
+Missing input or output delay  
+An output delay is missing on SFDX2_TX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#30 Warning
+Missing input or output delay  
+An output delay is missing on SRX1_RX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#31 Warning
+Missing input or output delay  
+An output delay is missing on SRX1_TX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#32 Warning
+Missing input or output delay  
+An output delay is missing on SRX2_RX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#33 Warning
+Missing input or output delay  
+An output delay is missing on SRX2_TX relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#34 Warning
+Missing input or output delay  
+An output delay is missing on codec_fb_clk_p relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#35 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[0] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#36 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[10] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#37 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[11] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#38 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[1] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#39 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[2] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#40 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[3] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#41 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[4] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#42 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[5] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#43 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[6] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#44 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[7] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#45 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[8] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#46 Warning
+Missing input or output delay  
+An output delay is missing on tx_codec_d[9] relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#47 Warning
+Missing input or output delay  
+An output delay is missing on tx_enable1 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#48 Warning
+Missing input or output delay  
+An output delay is missing on tx_enable2 relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-18#49 Warning
+Missing input or output delay  
+An output delay is missing on tx_frame_p relative to the rising and/or falling clock edge(s) of codec_data_clk_p.
+Related violations: <none>
+
+TIMING-20#1 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[0] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#2 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[10] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#3 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[11] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#4 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[12] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#5 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[13] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#6 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[14] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#7 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[15] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#8 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[16] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#9 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[17] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#10 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[18] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#11 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[19] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#12 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[1] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#13 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[20] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#14 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[21] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#15 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[22] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#16 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[23] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#17 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[24] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#18 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[25] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#19 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[26] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#20 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[27] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#21 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[28] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#22 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[29] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[29]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#23 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[2] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#24 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[30] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[30]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#25 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[31] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[31]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#26 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[32] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[32]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#27 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[33] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[33]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#28 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[34] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[34]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#29 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[35] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[35]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#30 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[36] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[36]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#31 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[37] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[37]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#32 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[38] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[38]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#33 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[39] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[39]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#34 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[3] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#35 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[40] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[40]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#36 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[41] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[41]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#37 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[42] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[42]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#38 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[43] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[43]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#39 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[44] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[44]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#40 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[45] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[45]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#41 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[46] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[46]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#42 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[47] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[47]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#43 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[48] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[48]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#44 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[49] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[49]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#45 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[4] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#46 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[50] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[50]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#47 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[51] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[51]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#48 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[52] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[52]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#49 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[53] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[53]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#50 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[54] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[54]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#51 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[55] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[55]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#52 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[56] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[56]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#53 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[57] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[57]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#54 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[58] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[58]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#55 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[59] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[59]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#56 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[5] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#57 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[60] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[60]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#58 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[61] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[61]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#59 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[62] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[62]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#60 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[63] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[63]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#61 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[6] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#62 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[7] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#63 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[8] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#64 Warning
+Non-clocked latch  
+The latch b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[9] cannot be properly analyzed as its control pin b200_core/radio_0/convert_16sc_to_xxxx/convert_16sc_to_12sc/curr_word_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+LATCH-1#1 Advisory
+Existing latches in the design  
+There are 64 latches found in the design. Inferred latches are often the result of HDL coding mistakes, such as incomplete if or case statements.
+Related violations: <none>
+
+

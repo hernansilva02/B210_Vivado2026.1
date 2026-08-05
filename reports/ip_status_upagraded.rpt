@@ -1,0 +1,163 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Aug  4 21:59:16 2026
+| Host         : hernan-ubuntu-vm running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_ip_status
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+IP Status Summary
+
+1. Project IP Status
+--------------------
+Your project uses 28 IP. Some of these IP may have undergone changes in this release of the software. Please review the recommended actions.
+
+More information on the Xilinx versioning policy is available at www.xilinx.com.
+
+Project IP Instances
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| Instance Name                   | Status     | Recommendation      | Change    | IP Name            | IP      | New Version   | New        | Original Part        |
+|                                 |            |                     | Log       |                    | Version |               | License    |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| axi_fft                         | Up-to-date | No changes required |  *(1)     | Fast Fourier       | 9.1     | 9.1 (Rev. 16) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           | Transform          | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 16)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| axi_hb31                        | Up-to-date | No changes required |  *(2)     | FIR Compiler       | 7.2     | 7.2 (Rev. 27) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 27)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| axi_hb47                        | Up-to-date | No changes required |  *(3)     | FIR Compiler       | 7.2     | 7.2 (Rev. 27) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 27)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| b200_clk_gen                    | Up-to-date | No changes required |  *(4)     | Clocking Wizard    | 6.0     | 6.0 (Rev. 19) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 19)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| complex_multiplier              | Up-to-date | No changes required |  *(5)     | Complex Multiplier | 6.0     | 6.0 (Rev. 28) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 28)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| complex_multiplier_dds          | Up-to-date | No changes required |  *(6)     | Complex Multiplier | 6.0     | 6.0 (Rev. 28) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 28)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| complex_to_magphase             | Up-to-date | No changes required |  *(7)     | CORDIC             | 6.0     | 6.0 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| complex_to_magphase_int16_int24 | Up-to-date | No changes required |  *(8)     | CORDIC             | 6.0     | 6.0 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| complex_to_magphase_int17       | Up-to-date | No changes required |  *(9)     | CORDIC             | 6.0     | 6.0 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| complex_to_magphase_int32       | Up-to-date | No changes required |  *(10)    | CORDIC             | 6.0     | 6.0 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cordic_rotate_int24             | Up-to-date | No changes required |  *(11)    | CORDIC             | 6.0     | 6.0 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cordic_rotate_int24_int16       | Up-to-date | No changes required |  *(12)    | CORDIC             | 6.0     | 6.0 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cordic_rotator                  | Up-to-date | No changes required |  *(13)    | CORDIC             | 6.0     | 6.0 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cordic_rotator24                | Up-to-date | No changes required |  *(14)    | CORDIC             | 6.0     | 6.0 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| dds                             | Up-to-date | No changes required |  *(15)    | DDS Compiler       | 6.0     | 6.0 (Rev. 29) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 29)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| dds_sin_cos_lut_only            | Up-to-date | No changes required |  *(16)    | DDS Compiler       | 6.0     | 6.0 (Rev. 29) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 29)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| divide_int16                    | Up-to-date | No changes required |  *(17)    | Divider Generator  | 5.1     | 5.1 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| divide_int16_int32              | Up-to-date | No changes required |  *(18)    | Divider Generator  | 5.1     | 5.1 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| divide_int24                    | Up-to-date | No changes required |  *(19)    | Divider Generator  | 5.1     | 5.1 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| divide_int32                    | Up-to-date | No changes required |  *(20)    | Divider Generator  | 5.1     | 5.1 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| divide_uint32                   | Up-to-date | No changes required |  *(21)    | Divider Generator  | 5.1     | 5.1 (Rev. 26) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           |                    | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 26)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| xfft_16k_16b                    | Up-to-date | No changes required |  *(22)    | Fast Fourier       | 9.1     | 9.1 (Rev. 16) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           | Transform          | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 16)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| xfft_1k_16b                     | Up-to-date | No changes required |  *(23)    | Fast Fourier       | 9.1     | 9.1 (Rev. 16) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           | Transform          | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 16)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| xfft_2k_16b                     | Up-to-date | No changes required |  *(24)    | Fast Fourier       | 9.1     | 9.1 (Rev. 16) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           | Transform          | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 16)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| xfft_32k_16b                    | Up-to-date | No changes required |  *(25)    | Fast Fourier       | 9.1     | 9.1 (Rev. 16) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           | Transform          | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 16)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| xfft_4k_16b                     | Up-to-date | No changes required |  *(26)    | Fast Fourier       | 9.1     | 9.1 (Rev. 16) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           | Transform          | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 16)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| xfft_64k_16b                    | Up-to-date | No changes required |  *(27)    | Fast Fourier       | 9.1     | 9.1 (Rev. 16) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           | Transform          | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 16)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| xfft_8k_16b                     | Up-to-date | No changes required |  *(28)    | Fast Fourier       | 9.1     | 9.1 (Rev. 16) | Included   | xc7k325tffg676-2     |
+|                                 |            |                     |           | Transform          | (Rev.   |               |            |                      |
+|                                 |            |                     |           |                    | 16)     |               |            |                      |
++---------------------------------+------------+---------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+*(1) /home/hernan/2026.1/data/ip/xilinx/xfft_v9_1/doc/xfft_v9_1_changelog.txt
+*(2) /home/hernan/2026.1/data/ip/xilinx/fir_compiler_v7_2/doc/fir_compiler_v7_2_changelog.txt
+*(3) /home/hernan/2026.1/data/ip/xilinx/fir_compiler_v7_2/doc/fir_compiler_v7_2_changelog.txt
+*(4) /home/hernan/2026.1/data/ip/xilinx/clk_wiz_v6_0/doc/clk_wiz_v6_0_changelog.txt
+*(5) /home/hernan/2026.1/data/ip/xilinx/cmpy_v6_0/doc/cmpy_v6_0_changelog.txt
+*(6) /home/hernan/2026.1/data/ip/xilinx/cmpy_v6_0/doc/cmpy_v6_0_changelog.txt
+*(7) /home/hernan/2026.1/data/ip/xilinx/cordic_v6_0/doc/cordic_v6_0_changelog.txt
+*(8) /home/hernan/2026.1/data/ip/xilinx/cordic_v6_0/doc/cordic_v6_0_changelog.txt
+*(9) /home/hernan/2026.1/data/ip/xilinx/cordic_v6_0/doc/cordic_v6_0_changelog.txt
+*(10) /home/hernan/2026.1/data/ip/xilinx/cordic_v6_0/doc/cordic_v6_0_changelog.txt
+*(11) /home/hernan/2026.1/data/ip/xilinx/cordic_v6_0/doc/cordic_v6_0_changelog.txt
+*(12) /home/hernan/2026.1/data/ip/xilinx/cordic_v6_0/doc/cordic_v6_0_changelog.txt
+*(13) /home/hernan/2026.1/data/ip/xilinx/cordic_v6_0/doc/cordic_v6_0_changelog.txt
+*(14) /home/hernan/2026.1/data/ip/xilinx/cordic_v6_0/doc/cordic_v6_0_changelog.txt
+*(15) /home/hernan/2026.1/data/ip/xilinx/dds_compiler_v6_0/doc/dds_compiler_v6_0_changelog.txt
+*(16) /home/hernan/2026.1/data/ip/xilinx/dds_compiler_v6_0/doc/dds_compiler_v6_0_changelog.txt
+*(17) /home/hernan/2026.1/data/ip/xilinx/div_gen_v5_1/doc/div_gen_v5_1_changelog.txt
+*(18) /home/hernan/2026.1/data/ip/xilinx/div_gen_v5_1/doc/div_gen_v5_1_changelog.txt
+*(19) /home/hernan/2026.1/data/ip/xilinx/div_gen_v5_1/doc/div_gen_v5_1_changelog.txt
+*(20) /home/hernan/2026.1/data/ip/xilinx/div_gen_v5_1/doc/div_gen_v5_1_changelog.txt
+*(21) /home/hernan/2026.1/data/ip/xilinx/div_gen_v5_1/doc/div_gen_v5_1_changelog.txt
+*(22) /home/hernan/2026.1/data/ip/xilinx/xfft_v9_1/doc/xfft_v9_1_changelog.txt
+*(23) /home/hernan/2026.1/data/ip/xilinx/xfft_v9_1/doc/xfft_v9_1_changelog.txt
+*(24) /home/hernan/2026.1/data/ip/xilinx/xfft_v9_1/doc/xfft_v9_1_changelog.txt
+*(25) /home/hernan/2026.1/data/ip/xilinx/xfft_v9_1/doc/xfft_v9_1_changelog.txt
+*(26) /home/hernan/2026.1/data/ip/xilinx/xfft_v9_1/doc/xfft_v9_1_changelog.txt
+*(27) /home/hernan/2026.1/data/ip/xilinx/xfft_v9_1/doc/xfft_v9_1_changelog.txt
+*(28) /home/hernan/2026.1/data/ip/xilinx/xfft_v9_1/doc/xfft_v9_1_changelog.txt
+
+

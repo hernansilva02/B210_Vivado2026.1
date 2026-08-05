@@ -1,0 +1,293 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Sun Jul 13 13:06:20 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : report_drc -file b200_drc_routed.rpt -pb b200_drc_routed.pb -rpx b200_drc_routed.rpx
+| Design       : b200
+| Device       : xc7k325tffg676-2
+| Speed File   : -2
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 49
++----------+----------+-------------------------------------------------------------------+------------+
+| Rule     | Severity | Description                                                       | Violations |
++----------+----------+-------------------------------------------------------------------+------------+
+| CFGBVS-1 | Warning  | Missing CFGBVS and CONFIG_VOLTAGE Design Properties               | 1          |
+| DPIP-1   | Warning  | Input pipelining                                                  | 16         |
+| DPOP-1   | Warning  | PREG Output pipelining                                            | 8          |
+| AVAL-4   | Advisory | enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND | 16         |
+| REQP-31  | Advisory | enum_PREG_0_connects_CEP_GND                                      | 8          |
++----------+----------+-------------------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+CFGBVS-1#1 Warning
+Missing CFGBVS and CONFIG_VOLTAGE Design Properties  
+Neither the CFGBVS nor CONFIG_VOLTAGE voltage property is set in the current_design.  Configuration bank voltage select (CFGBVS) must be set to VCCO or GND, and CONFIG_VOLTAGE must be set to the correct configuration voltage, in order to determine the I/O voltage support for the pins in bank 0.  It is suggested to specify these either using the 'Edit Device Properties' function in the GUI or directly in the XDC file using the following syntax:
+
+ set_property CFGBVS value1 [current_design]
+ #where value1 is either VCCO or GND
+
+ set_property CONFIG_VOLTAGE value2 [current_design]
+ #where value2 is the voltage provided to configuration bank 0
+
+Refer to the device configuration user guide for more information.
+Related violations: <none>
+
+DPIP-1#1 Warning
+Input pipelining  
+DSP b200_core/radio_0/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL input b200_core/radio_0/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP b200_core/radio_0/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL input b200_core/radio_0/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP b200_core/radio_0/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL input b200_core/radio_0/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP b200_core/radio_0/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL input b200_core/radio_0/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP b200_core/radio_0/duc_chain/mult_i/dsp_bl.DSP48_BL input b200_core/radio_0/duc_chain/mult_i/dsp_bl.DSP48_BL/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP b200_core/radio_0/duc_chain/mult_i/dsp_bl.DSP48_BL input b200_core/radio_0/duc_chain/mult_i/dsp_bl.DSP48_BL/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#7 Warning
+Input pipelining  
+DSP b200_core/radio_0/duc_chain/mult_q/dsp_bl.DSP48_BL input b200_core/radio_0/duc_chain/mult_q/dsp_bl.DSP48_BL/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#8 Warning
+Input pipelining  
+DSP b200_core/radio_0/duc_chain/mult_q/dsp_bl.DSP48_BL input b200_core/radio_0/duc_chain/mult_q/dsp_bl.DSP48_BL/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#9 Warning
+Input pipelining  
+DSP b200_core/radio_1/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL input b200_core/radio_1/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#10 Warning
+Input pipelining  
+DSP b200_core/radio_1/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL input b200_core/radio_1/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#11 Warning
+Input pipelining  
+DSP b200_core/radio_1/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL input b200_core/radio_1/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#12 Warning
+Input pipelining  
+DSP b200_core/radio_1/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL input b200_core/radio_1/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#13 Warning
+Input pipelining  
+DSP b200_core/radio_1/duc_chain/mult_i/dsp_bl.DSP48_BL input b200_core/radio_1/duc_chain/mult_i/dsp_bl.DSP48_BL/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#14 Warning
+Input pipelining  
+DSP b200_core/radio_1/duc_chain/mult_i/dsp_bl.DSP48_BL input b200_core/radio_1/duc_chain/mult_i/dsp_bl.DSP48_BL/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#15 Warning
+Input pipelining  
+DSP b200_core/radio_1/duc_chain/mult_q/dsp_bl.DSP48_BL input b200_core/radio_1/duc_chain/mult_q/dsp_bl.DSP48_BL/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#16 Warning
+Input pipelining  
+DSP b200_core/radio_1/duc_chain/mult_q/dsp_bl.DSP48_BL input b200_core/radio_1/duc_chain/mult_q/dsp_bl.DSP48_BL/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP b200_core/radio_0/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL output b200_core/radio_0/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP b200_core/radio_0/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL output b200_core/radio_0/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#3 Warning
+PREG Output pipelining  
+DSP b200_core/radio_0/duc_chain/mult_i/dsp_bl.DSP48_BL output b200_core/radio_0/duc_chain/mult_i/dsp_bl.DSP48_BL/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#4 Warning
+PREG Output pipelining  
+DSP b200_core/radio_0/duc_chain/mult_q/dsp_bl.DSP48_BL output b200_core/radio_0/duc_chain/mult_q/dsp_bl.DSP48_BL/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#5 Warning
+PREG Output pipelining  
+DSP b200_core/radio_1/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL output b200_core/radio_1/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#6 Warning
+PREG Output pipelining  
+DSP b200_core/radio_1/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL output b200_core/radio_1/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#7 Warning
+PREG Output pipelining  
+DSP b200_core/radio_1/duc_chain/mult_i/dsp_bl.DSP48_BL output b200_core/radio_1/duc_chain/mult_i/dsp_bl.DSP48_BL/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#8 Warning
+PREG Output pipelining  
+DSP b200_core/radio_1/duc_chain/mult_q/dsp_bl.DSP48_BL output b200_core/radio_1/duc_chain/mult_q/dsp_bl.DSP48_BL/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+AVAL-4#1 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_0/ddc_chain/new_hb.hbdec1/blk00000003/blk00000015: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#2 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_0/ddc_chain/new_hb.hbdec1/blk00000003/blk00000016: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#3 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_0/ddc_chain/new_hb.hbdec2/blk00000003/blk00000010: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#4 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_0/ddc_chain/new_hb.hbdec2/blk00000003/blk00000011: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#5 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_0/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#6 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_0/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#7 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_0/duc_chain/mult_i/dsp_bl.DSP48_BL: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#8 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_0/duc_chain/mult_q/dsp_bl.DSP48_BL: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#9 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_1/ddc_chain/new_hb.hbdec1/blk00000003/blk00000015: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#10 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_1/ddc_chain/new_hb.hbdec1/blk00000003/blk00000016: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#11 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_1/ddc_chain/new_hb.hbdec2/blk00000003/blk00000010: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#12 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_1/ddc_chain/new_hb.hbdec2/blk00000003/blk00000011: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#13 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_1/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#14 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_1/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#15 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_1/duc_chain/mult_i/dsp_bl.DSP48_BL: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#16 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+b200_core/radio_1/duc_chain/mult_q/dsp_bl.DSP48_BL: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+REQP-31#1 Advisory
+enum_PREG_0_connects_CEP_GND  
+b200_core/radio_0/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL: When the DSP48E1 PREG attribute is set to 0, the CEP input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-31#2 Advisory
+enum_PREG_0_connects_CEP_GND  
+b200_core/radio_0/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL: When the DSP48E1 PREG attribute is set to 0, the CEP input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-31#3 Advisory
+enum_PREG_0_connects_CEP_GND  
+b200_core/radio_0/duc_chain/mult_i/dsp_bl.DSP48_BL: When the DSP48E1 PREG attribute is set to 0, the CEP input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-31#4 Advisory
+enum_PREG_0_connects_CEP_GND  
+b200_core/radio_0/duc_chain/mult_q/dsp_bl.DSP48_BL: When the DSP48E1 PREG attribute is set to 0, the CEP input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-31#5 Advisory
+enum_PREG_0_connects_CEP_GND  
+b200_core/radio_1/ddc_chain/new_hb.mult_i/dsp_bl.DSP48_BL: When the DSP48E1 PREG attribute is set to 0, the CEP input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-31#6 Advisory
+enum_PREG_0_connects_CEP_GND  
+b200_core/radio_1/ddc_chain/new_hb.mult_q/dsp_bl.DSP48_BL: When the DSP48E1 PREG attribute is set to 0, the CEP input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-31#7 Advisory
+enum_PREG_0_connects_CEP_GND  
+b200_core/radio_1/duc_chain/mult_i/dsp_bl.DSP48_BL: When the DSP48E1 PREG attribute is set to 0, the CEP input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-31#8 Advisory
+enum_PREG_0_connects_CEP_GND  
+b200_core/radio_1/duc_chain/mult_q/dsp_bl.DSP48_BL: When the DSP48E1 PREG attribute is set to 0, the CEP input pin should be tied to GND to save power.
+Related violations: <none>
+
+

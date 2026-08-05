@@ -1,0 +1,38 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 17-jul-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sat Aug  1 22:52:34 2026
+# Process ID         : 818066
+# Current directory  : /home/hernan/Documents/MarsupialRF/B210_Project_Firmwire_2026_new
+# Command line       : vivado -mode tcl
+# Log file           : /home/hernan/Documents/MarsupialRF/B210_Project_Firmwire_2026_new/vivado.log
+# Journal file       : /home/hernan/Documents/MarsupialRF/B210_Project_Firmwire_2026_new/vivado.jou
+# Running On         : hernan-ubuntu-vm
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
+# CPU Frequency      : 3392.294 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 10423 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 19013 MB
+# Available Virtual  : 17662 MB
+#-----------------------------------------------------------
+open_project B210_Project_Firmwire.xpr
+WARNING: [filemgmt 56-3] IPUserFilesDir: Could not find the directory '/home/hernan/Documents/MarsupialRF/B210_Project_Firmwire_2026_new/B210_Project_Firmwire.ip_user_files'.
+CRITICAL WARNING: [Project 1-19] Could not find the file '/home/hernan/Documents/MarsupialRF/B210_Mini_Firmware_Project_Test/TOP/edge_detect.v'.
+CRITICAL WARNING: [Project 1-19] Could not find the file '/home/hernan/Documents/MarsupialRF/B210_Mini_Firmware_Project_Test/TOP/pps_switch.v'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/hernan/2026.1/data/ip'.
+B210_Project_Firmwire
+source get_files.tcl -notrace
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Aug  1 22:53:12 2026...

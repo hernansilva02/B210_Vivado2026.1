@@ -1,0 +1,185 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Aug  5 01:17:13 2026
+| Host         : hernan-ubuntu-vm running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_utilization -hierarchical -file reports/post_synth_utilization.rpt
+| Design       : b200
+| Device       : xc7k325tffg676-2
+| Speed File   : -2
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------------------------------+--------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|                Instance               |                Module                | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++---------------------------------------+--------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| b200                                  |                                (top) |      34754 |      16881 |   17032 |  841 | 14171 |     46 |      3 |         28 |
+|   (b200)                              |                                (top) |          7 |          7 |       0 |    0 |    42 |      0 |      0 |          0 |
+|   (b200_io_i0)                        |                              b200_io |          0 |          0 |       0 |    0 |    50 |      0 |      0 |          0 |
+|   b200_core                           |                            b200_core |      19744 |      13249 |    5720 |  775 | 12297 |     22 |      3 |         28 |
+|     uart_timing_fifo                  |                          axi_fifo_69 |         59 |          9 |       0 |   50 |     7 |      0 |      0 |          0 |
+|       gen_fifo_short.fifo_short       |                       axi_fifo_short |         59 |          9 |       0 |   50 |     7 |      0 |      0 |          0 |
+|     demux_for_ctrl                    |                           axi_demux4 |         20 |         20 |       0 |    0 |   135 |      0 |      0 |          0 |
+|       axi_fifo_flop2                  |                   axi_fifo_flop2_190 |         19 |         19 |       0 |    0 |   132 |      0 |      0 |          0 |
+|     demux_for_tx                      |           axi_demux4__parameterized0 |         80 |         80 |       0 |    0 |   135 |      0 |      0 |          0 |
+|       axi_fifo_flop2                  |                   axi_fifo_flop2_189 |         79 |         79 |       0 |    0 |   132 |      0 |      0 |          0 |
+|     extra_rx_buff                     |             axi_fifo__parameterized1 |         61 |         61 |       0 |    0 |    30 |      7 |      1 |          0 |
+|     misc_spi                          |                      simple_spi_core |         71 |         71 |       0 |    0 |   156 |      0 |      0 |          0 |
+|       (misc_spi)                      |                      simple_spi_core |         11 |         11 |       0 |    0 |    97 |      0 |      0 |          0 |
+|     mux_for_resp                      |                             axi_mux4 |        177 |        177 |       0 |    0 |   137 |      0 |      0 |          0 |
+|       axi_fifo_flop2                  |                   axi_fifo_flop2_185 |        173 |        173 |       0 |    0 |   132 |      0 |      0 |          0 |
+|     mux_for_rx                        |                          axi_mux4_67 |         75 |         75 |       0 |    0 |   136 |      0 |      0 |          0 |
+|       axi_fifo_flop2                  |                   axi_fifo_flop2_184 |         72 |         72 |       0 |    0 |   132 |      0 |      0 |          0 |
+|     radio_0                           |                         radio_legacy |      18870 |      12490 |    5720 |  660 | 11253 |      8 |      0 |         28 |
+|       tx_responder                    |                         tx_responder |        220 |        124 |       0 |   96 |   139 |      0 |      0 |          0 |
+|         trig                          |                  trigger_context_pkt |         47 |         47 |       0 |    0 |   104 |      0 |      0 |          0 |
+|           (trig)                      |                  trigger_context_pkt |         20 |         20 |       0 |    0 |    62 |      0 |      0 |          0 |
+|         ack_err_gen                   |                context_packet_gen_85 |         70 |         70 |       0 |    0 |     4 |      0 |      0 |          0 |
+|         ack_queue                     |       axi_fifo_short__parameterized1 |        102 |          6 |       0 |   96 |     7 |      0 |      0 |          0 |
+|       (ctrl_fifo)                     |                        axi_fifo_2clk |        113 |         69 |      44 |    0 |    14 |      0 |      0 |          0 |
+|       (rx_fifo)                       |        axi_fifo_2clk__parameterized0 |       3495 |        679 |    2816 |    0 |   178 |      0 |      0 |          0 |
+|       (tx_fifo)                       |     axi_fifo_2clk__parameterized0_76 |       3489 |        673 |    2816 |    0 |   173 |      0 |      0 |          0 |
+|       add_fp_gpio.fp_gpio_atr         |                             gpio_atr |         30 |         30 |       0 |    0 |   103 |      0 |      0 |          0 |
+|       convert_16sc_to_xxxx            |              chdr_16sc_to_xxxx_chain |       1152 |       1152 |       0 |    0 |   448 |      0 |      0 |          0 |
+|         convert_16sc_to_12sc          |                    chdr_16sc_to_12sc |        235 |        235 |       0 |    0 |   135 |      0 |      0 |          0 |
+|         convert_16sc_to_8sc           |                     chdr_16sc_to_8sc |         78 |         78 |       0 |    0 |    38 |      0 |      0 |          0 |
+|         demux_pack_chain              |                       axi_demux4_175 |        739 |        739 |       0 |    0 |   135 |      0 |      0 |          0 |
+|           axi_fifo_flop2              |                   axi_fifo_flop2_178 |        738 |        738 |       0 |    0 |   132 |      0 |      0 |          0 |
+|         mux_pack_chain                |         axi_mux4__parameterized0_176 |         94 |         94 |       0 |    0 |   135 |      0 |      0 |          0 |
+|           axi_fifo_flop2              |                   axi_fifo_flop2_177 |         94 |         94 |       0 |    0 |   132 |      0 |      0 |          0 |
+|       convert_xxxx_to_16sc            |              chdr_xxxx_to_16sc_chain |        970 |        970 |       0 |    0 |   394 |      0 |      0 |          0 |
+|         convert_12sc_to_16sc          |                    chdr_12sc_to_16sc |        146 |        146 |       0 |    0 |    53 |      0 |      0 |          0 |
+|         convert_32f_to_16sc           |                     chdr_32f_to_16sc |        253 |        253 |       0 |    0 |    66 |      0 |      0 |          0 |
+|           (convert_32f_to_16sc)       |                     chdr_32f_to_16sc |         43 |         43 |       0 |    0 |    66 |      0 |      0 |          0 |
+|           float_to_iq_imag1           |                      float_to_iq_172 |         94 |         94 |       0 |    0 |     0 |      0 |      0 |          0 |
+|           float_to_iq_real1           |                      float_to_iq_174 |         86 |         86 |       0 |    0 |     0 |      0 |      0 |          0 |
+|         demux_pack_chain              |                       axi_demux4_168 |        368 |        368 |       0 |    0 |   135 |      0 |      0 |          0 |
+|           axi_fifo_flop2              |                   axi_fifo_flop2_171 |        368 |        368 |       0 |    0 |   132 |      0 |      0 |          0 |
+|         mux_pack_chain                |         axi_mux4__parameterized0_169 |        200 |        200 |       0 |    0 |   135 |      0 |      0 |          0 |
+|           axi_fifo_flop2              |                   axi_fifo_flop2_170 |        199 |        199 |       0 |    0 |   132 |      0 |      0 |          0 |
+|       ddc_chain                       |                            ddc_chain |       3159 |       3159 |       0 |    0 |  3421 |      0 |      0 |          2 |
+|         (ddc_chain)                   |                            ddc_chain |          0 |          0 |       0 |    0 |   156 |      0 |      0 |          0 |
+|         cordic                        |           cordic_z24__parameterized0 |       1583 |       1583 |       0 |    0 |  1566 |      0 |      0 |          0 |
+|           (cordic)                    |           cordic_z24__parameterized0 |         54 |         54 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage0               |        cordic_stage__parameterized19 |        155 |        155 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage1               |        cordic_stage__parameterized20 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage10              |        cordic_stage__parameterized29 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage11              |        cordic_stage__parameterized30 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage12              |        cordic_stage__parameterized31 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage13              |        cordic_stage__parameterized32 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage14              |        cordic_stage__parameterized33 |         77 |         77 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage15              |        cordic_stage__parameterized34 |         77 |         77 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage16              |        cordic_stage__parameterized35 |         77 |         77 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage17              |        cordic_stage__parameterized36 |         77 |         77 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage18              |        cordic_stage__parameterized37 |         53 |         53 |       0 |    0 |    55 |      0 |      0 |          0 |
+|           cordic_stage2               |        cordic_stage__parameterized21 |         77 |         77 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage3               |        cordic_stage__parameterized22 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage4               |        cordic_stage__parameterized23 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage5               |        cordic_stage__parameterized24 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage6               |        cordic_stage__parameterized25 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage7               |        cordic_stage__parameterized26 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage8               |        cordic_stage__parameterized27 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|           cordic_stage9               |        cordic_stage__parameterized28 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|         decim_i                       |                            cic_decim |        476 |        476 |       0 |    0 |   700 |      0 |      0 |          0 |
+|         decim_q                       |                        cic_decim_151 |        476 |        476 |       0 |    0 |   700 |      0 |      0 |          0 |
+|         sr_2                          |         setting_reg__parameterized42 |        324 |        324 |       0 |    0 |    10 |      0 |      0 |          0 |
+|       duc_chain                       |                            duc_chain |       4090 |       4090 |       0 |    0 |  4896 |      0 |      0 |         26 |
+|         (duc_chain)                   |                            duc_chain |        805 |        805 |       0 |    0 |    35 |      0 |      0 |          0 |
+|         cic_interp_i                  |                           cic_interp |        265 |        265 |       0 |    0 |   425 |      0 |      0 |          0 |
+|         cic_interp_q                  |                       cic_interp_115 |        265 |        265 |       0 |    0 |   425 |      0 |      0 |          0 |
+|         cordic                        |                           cordic_z24 |       1266 |       1266 |       0 |    0 |  1474 |      0 |      0 |          0 |
+|           (cordic)                    |                           cordic_z24 |          1 |          1 |       0 |    0 |    63 |      0 |      0 |          0 |
+|           cordic_stage0               |                         cordic_stage |         94 |         94 |       0 |    0 |    63 |      0 |      0 |          0 |
+|           cordic_stage1               |         cordic_stage__parameterized0 |         54 |         54 |       0 |    0 |    65 |      0 |      0 |          0 |
+|           cordic_stage10              |         cordic_stage__parameterized9 |         72 |         72 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage11              |        cordic_stage__parameterized10 |         73 |         73 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage12              |        cordic_stage__parameterized11 |         74 |         74 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage13              |        cordic_stage__parameterized12 |         75 |         75 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage14              |        cordic_stage__parameterized13 |         56 |         56 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage15              |        cordic_stage__parameterized14 |         56 |         56 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage16              |        cordic_stage__parameterized15 |         55 |         55 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage17              |        cordic_stage__parameterized16 |         55 |         55 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage18              |        cordic_stage__parameterized17 |         51 |         51 |       0 |    0 |    53 |      0 |      0 |          0 |
+|           cordic_stage2               |         cordic_stage__parameterized1 |         53 |         53 |       0 |    0 |    69 |      0 |      0 |          0 |
+|           cordic_stage3               |         cordic_stage__parameterized2 |         72 |         72 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage4               |         cordic_stage__parameterized3 |         70 |         70 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage5               |         cordic_stage__parameterized4 |         71 |         71 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage6               |         cordic_stage__parameterized5 |         70 |         70 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage7               |         cordic_stage__parameterized6 |         71 |         71 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage8               |         cordic_stage__parameterized7 |         72 |         72 |       0 |    0 |    75 |      0 |      0 |          0 |
+|           cordic_stage9               |         cordic_stage__parameterized8 |         71 |         71 |       0 |    0 |    75 |      0 |      0 |          0 |
+|         new_hb.hb1_i0                 |                             hb47_int |        414 |        414 |       0 |    0 |   579 |      0 |      0 |          6 |
+|           (new_hb.hb1_i0)             |                             hb47_int |        178 |        178 |       0 |    0 |   530 |      0 |      0 |          0 |
+|         new_hb.hb1_q0                 |                         hb47_int_119 |        414 |        414 |       0 |    0 |   589 |      0 |      0 |          6 |
+|           (new_hb.hb1_q0)             |                         hb47_int_119 |        178 |        178 |       0 |    0 |   540 |      0 |      0 |          0 |
+|         new_hb.hb2_i0                 |                         hb47_int_120 |        390 |        390 |       0 |    0 |   627 |      0 |      0 |          6 |
+|           (new_hb.hb2_i0)             |                         hb47_int_120 |        162 |        162 |       0 |    0 |   578 |      0 |      0 |          0 |
+|         new_hb.hb2_q0                 |                         hb47_int_121 |        390 |        390 |       0 |    0 |   637 |      0 |      0 |          6 |
+|           (new_hb.hb2_q0)             |                         hb47_int_121 |        162 |        162 |       0 |    0 |   588 |      0 |      0 |          0 |
+|       fe_gpio_atr                     |             gpio_atr__parameterized0 |         32 |         32 |       0 |    0 |    57 |      0 |      0 |          0 |
+|       new_rx_control                  |                       new_rx_control |        395 |        234 |       0 |  161 |   176 |      0 |      0 |          0 |
+|         (new_rx_control)              |                       new_rx_control |         53 |         53 |       0 |    0 |    64 |      0 |      0 |          0 |
+|         commandfifo                   |   axi_fifo_short__parameterized1_112 |        196 |        100 |       0 |   96 |     7 |      0 |      0 |          0 |
+|         output_fifo                   |                   axi_fifo_short_113 |        145 |         80 |       0 |   65 |     7 |      0 |      0 |          0 |
+|       new_rx_framer                   |                        new_rx_framer |        488 |        261 |       0 |  227 |   260 |      4 |      0 |          0 |
+|         (new_rx_framer)               |                        new_rx_framer |         13 |         13 |       0 |    0 |   146 |      0 |      0 |          0 |
+|         datafifo                      |             axi_fifo__parameterized3 |        142 |        142 |       0 |    0 |    44 |      4 |      0 |          0 |
+|           gen_fifo_bram.fifo_bram     |        axi_fifo_bram__parameterized1 |        142 |        142 |       0 |    0 |    44 |      4 |      0 |          0 |
+|             (gen_fifo_bram.fifo_bram) |        axi_fifo_bram__parameterized1 |         55 |         55 |       0 |    0 |    44 |      0 |      0 |          0 |
+|             ram                       |            ram_2port__parameterized2 |         87 |         87 |       0 |    0 |     0 |      4 |      0 |          0 |
+|               impl                    |  ram_2port_impl_auto__parameterized2 |         87 |         87 |       0 |    0 |     0 |      4 |      0 |          0 |
+|         hdrfifo                       |       axi_fifo_short__parameterized2 |        123 |         42 |       0 |   81 |     7 |      0 |      0 |          0 |
+|         hdrfifo2                      |   axi_fifo_short__parameterized2_110 |        110 |         29 |       0 |   81 |     7 |      0 |      0 |          0 |
+|         output_fifo                   |                   axi_fifo_short_111 |         76 |         11 |       0 |   65 |     7 |      0 |      0 |          0 |
+|       radio_ctrl_proc                 |                   radio_ctrl_proc_74 |         89 |         89 |       0 |    0 |   115 |      0 |      0 |          0 |
+|         (radio_ctrl_proc)             |                   radio_ctrl_proc_74 |         89 |         89 |       0 |    0 |   115 |      0 |      0 |          0 |
+|       response_mux                    |             axi_mux4__parameterized1 |         69 |         69 |       0 |    0 |     4 |      0 |      0 |          0 |
+|       rx_mux                          |             axi_mux4__parameterized0 |        146 |        146 |       0 |    0 |   135 |      0 |      0 |          0 |
+|         axi_fifo_flop2                |                       axi_fifo_flop2 |        145 |        145 |       0 |    0 |   132 |      0 |      0 |          0 |
+|       timekeeper                      |                    timekeeper_legacy |        197 |        197 |       0 |    0 |   199 |      0 |      0 |          0 |
+|         (timekeeper)                  |                    timekeeper_legacy |        164 |        164 |       0 |    0 |   131 |      0 |      0 |          0 |
+|       tx_deframer                     |                      new_tx_deframer |        278 |        102 |       0 |  176 |   120 |      0 |      0 |          0 |
+|         (tx_deframer)                 |                      new_tx_deframer |          2 |          2 |       0 |    0 |   113 |      0 |      0 |          0 |
+|         ofifo                         |       axi_fifo_short__parameterized0 |        276 |        100 |       0 |  176 |     7 |      0 |      0 |          0 |
+|     radio_ctrl_proc                   |                      radio_ctrl_proc |         28 |         28 |       0 |    0 |    51 |      0 |      0 |          0 |
+|       (radio_ctrl_proc)               |                      radio_ctrl_proc |         28 |         28 |       0 |    0 |    51 |      0 |      0 |          0 |
+|     radio_ctrl_proc_timing_fifo       |                             axi_fifo |        109 |         44 |       0 |   65 |     7 |      0 |      0 |          0 |
+|       gen_fifo_short.fifo_short       |                    axi_fifo_short_73 |        109 |         44 |       0 |   65 |     7 |      0 |      0 |          0 |
+|     uart                              |                           cvita_uart |        144 |        144 |       0 |    0 |   161 |      0 |      1 |          0 |
+|       (uart)                          |                           cvita_uart |          4 |          4 |       0 |    0 |    69 |      0 |      0 |          0 |
+|   slave_fifo32                        |                   gpif2_slave_fifo32 |      14968 |       3590 |   11312 |   66 |  1743 |     24 |      0 |          0 |
+|     (slave_fifo32)                    |                   gpif2_slave_fifo32 |         23 |         23 |       0 |    0 |   103 |      0 |      0 |          0 |
+|     fifo64_to_gpif2_resp              |      fifo64_to_gpif2__parameterized0 |        201 |        177 |      24 |    0 |   187 |      4 |      0 |          0 |
+|       outgress_timing_fifo            |          axi_fifo__parameterized8_48 |         86 |         86 |       0 |    0 |    68 |      0 |      0 |          0 |
+|         gen_fifo_flop2.fifo_flop2     |    axi_fifo_flop2__parameterized2_49 |         86 |         86 |       0 |    0 |    68 |      0 |      0 |          0 |
+|     fifo64_to_gpif2_rx                |                      fifo64_to_gpif2 |       7112 |       1480 |    5632 |    0 |   602 |      4 |      0 |          0 |
+|       cross_clock_fifo                |     axi_fifo_2clk__parameterized2_29 |       7019 |       1387 |    5632 |    0 |   453 |      0 |      0 |          0 |
+|         (cross_clock_fifo)            |     axi_fifo_2clk__parameterized2_29 |       6818 |       1186 |    5632 |    0 |   397 |      0 |      0 |          0 |
+|         synchronizer_i_rst            |      synchronizer__parameterized2_31 |        136 |        136 |       0 |    0 |     2 |      0 |      0 |          0 |
+|           synchronizer_false_path     | synchronizer_impl__parameterized2_38 |        136 |        136 |       0 |    0 |     2 |      0 |      0 |          0 |
+|       outgress_timing_fifo            |             axi_fifo__parameterized8 |         32 |         32 |       0 |    0 |    68 |      0 |      0 |          0 |
+|         gen_fifo_flop2.fifo_flop2     |       axi_fifo_flop2__parameterized2 |         32 |         32 |       0 |    0 |    68 |      0 |      0 |          0 |
+|     gpif2_to_fifo64_ctrl              |      gpif2_to_fifo64__parameterized0 |        318 |        261 |      24 |   33 |   221 |      8 |      0 |          0 |
+|       (min_read_buff)                 |                   axi_fifo_legacy_11 |         50 |         50 |       0 |    0 |    45 |      0 |      0 |          0 |
+|       checker                         |                gpif2_error_checker_8 |        105 |        105 |       0 |    0 |    98 |      4 |      0 |          0 |
+|       fifo32_to_fifo64                |               axi_fifo32_to_fifo64_9 |         64 |         64 |       0 |    0 |    33 |      0 |      0 |          0 |
+|     gpif2_to_fifo64_tx                |                      gpif2_to_fifo64 |       7314 |       1649 |    5632 |   33 |   630 |      8 |      0 |          0 |
+|       (min_read_buff)                 |                      axi_fifo_legacy |         50 |         50 |       0 |    0 |    45 |      0 |      0 |          0 |
+|       checker                         |                  gpif2_error_checker |        110 |        110 |       0 |    0 |    98 |      4 |      0 |          0 |
+|       cross_clock_fifo                |        axi_fifo_2clk__parameterized2 |       7046 |       1414 |    5632 |    0 |   447 |      0 |      0 |          0 |
+|         (cross_clock_fifo)            |        axi_fifo_2clk__parameterized2 |       6847 |       1215 |    5632 |    0 |   391 |      0 |      0 |          0 |
+|         synchronizer_i_rst            |         synchronizer__parameterized2 |        135 |        135 |       0 |    0 |     2 |      0 |      0 |          0 |
+|           synchronizer_false_path     |  synchronizer_impl__parameterized2_5 |        135 |        135 |       0 |    0 |     2 |      0 |      0 |          0 |
+|       fifo32_to_fifo64                |                 axi_fifo32_to_fifo64 |         64 |         64 |       0 |    0 |    33 |      0 |      0 |          0 |
++---------------------------------------+--------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+
+

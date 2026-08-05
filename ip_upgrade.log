@@ -1,0 +1,1451 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:23 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'xfft_8k_16b'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of xfft_8k_16b (xilinx.com:ip:xfft:9.1) from (Rev. 6) to (Rev. 12)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+An attempt to modify the value of disabled parameter 'target_data_throughput' from '50' to '123' has been ignored for IP 'xfft_8k_16b'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:xfft:9.1 -user_name xfft_8k_16b
+set_property -dict "\
+  CONFIG.Component_Name {xfft_8k_16b} \
+  CONFIG.M_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.M_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.M_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.M_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_DATA.PHASE {0.0} \
+  CONFIG.M_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.M_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TUSER_WIDTH {24} \
+  CONFIG.M_AXIS_STATUS.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_STATUS.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_STATUS.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TLAST {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TREADY {1} \
+  CONFIG.M_AXIS_STATUS.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_STATUS.INSERT_VIP {0} \
+  CONFIG.M_AXIS_STATUS.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_STATUS.PHASE {0.0} \
+  CONFIG.M_AXIS_STATUS.TDATA_NUM_BYTES {1} \
+  CONFIG.M_AXIS_STATUS.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TID_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_CONFIG.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_CONFIG.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TLAST {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TREADY {1} \
+  CONFIG.S_AXIS_CONFIG.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_CONFIG.INSERT_VIP {0} \
+  CONFIG.S_AXIS_CONFIG.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_CONFIG.PHASE {0.0} \
+  CONFIG.S_AXIS_CONFIG.TDATA_NUM_BYTES {5} \
+  CONFIG.S_AXIS_CONFIG.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TID_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.S_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.S_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.S_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_DATA.PHASE {0.0} \
+  CONFIG.S_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.S_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TUSER_WIDTH {0} \
+  CONFIG.aclk_intf.ASSOCIATED_BUSIF {S_AXIS_CONFIG:M_AXIS_DATA:M_AXIS_STATUS:S_AXIS_DATA} \
+  CONFIG.aclk_intf.ASSOCIATED_CLKEN {aclken} \
+  CONFIG.aclk_intf.ASSOCIATED_PORT {} \
+  CONFIG.aclk_intf.ASSOCIATED_RESET {aresetn} \
+  CONFIG.aclk_intf.CLK_DOMAIN {} \
+  CONFIG.aclk_intf.FREQ_HZ {100000000} \
+  CONFIG.aclk_intf.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.aclk_intf.INSERT_VIP {0} \
+  CONFIG.aclk_intf.PHASE {0.0} \
+  CONFIG.aclken {false} \
+  CONFIG.aclken_intf.POLARITY {ACTIVE_HIGH} \
+  CONFIG.aresetn {true} \
+  CONFIG.aresetn_intf.INSERT_VIP {0} \
+  CONFIG.aresetn_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.butterfly_type {use_xtremedsp_slices} \
+  CONFIG.channels {1} \
+  CONFIG.complex_mult_type {use_mults_performance} \
+  CONFIG.cyclic_prefix_insertion {false} \
+  CONFIG.data_format {fixed_point} \
+  CONFIG.event_data_in_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_in_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_data_out_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_out_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_fft_overflow_intf.PortWidth {1} \
+  CONFIG.event_fft_overflow_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_frame_started_intf.PortWidth {1} \
+  CONFIG.event_frame_started_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_status_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_status_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_missing_intf.PortWidth {1} \
+  CONFIG.event_tlast_missing_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_unexpected_intf.PortWidth {1} \
+  CONFIG.event_tlast_unexpected_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.implementation_options {pipelined_streaming_io} \
+  CONFIG.input_width {16} \
+  CONFIG.memory_options_data {block_ram} \
+  CONFIG.memory_options_hybrid {false} \
+  CONFIG.memory_options_phase_factors {block_ram} \
+  CONFIG.memory_options_reorder {block_ram} \
+  CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors {6} \
+  CONFIG.output_ordering {bit_reversed_order} \
+  CONFIG.ovflo {true} \
+  CONFIG.phase_factor_width {24} \
+  CONFIG.rounding_modes {convergent_rounding} \
+  CONFIG.run_time_configurable_transform_length {true} \
+  CONFIG.scaling_options {scaled} \
+  CONFIG.super_sample_rates {1} \
+  CONFIG.systolicfft_inv {false} \
+  CONFIG.target_clock_frequency {250} \
+  CONFIG.target_data_throughput {123} \
+  CONFIG.throttle_scheme {nonrealtime} \
+  CONFIG.transform_length {8192} \
+  CONFIG.xk_index {true} " [get_ips xfft_8k_16b]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:21 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'xfft_64k_16b'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of xfft_64k_16b (xilinx.com:ip:xfft:9.1) from (Rev. 6) to (Rev. 12)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+An attempt to modify the value of disabled parameter 'target_data_throughput' from '50' to '123' has been ignored for IP 'xfft_64k_16b'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:xfft:9.1 -user_name xfft_64k_16b
+set_property -dict "\
+  CONFIG.Component_Name {xfft_64k_16b} \
+  CONFIG.M_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.M_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.M_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.M_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_DATA.PHASE {0.0} \
+  CONFIG.M_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.M_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TUSER_WIDTH {24} \
+  CONFIG.M_AXIS_STATUS.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_STATUS.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_STATUS.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TLAST {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TREADY {1} \
+  CONFIG.M_AXIS_STATUS.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_STATUS.INSERT_VIP {0} \
+  CONFIG.M_AXIS_STATUS.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_STATUS.PHASE {0.0} \
+  CONFIG.M_AXIS_STATUS.TDATA_NUM_BYTES {1} \
+  CONFIG.M_AXIS_STATUS.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TID_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_CONFIG.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_CONFIG.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TLAST {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TREADY {1} \
+  CONFIG.S_AXIS_CONFIG.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_CONFIG.INSERT_VIP {0} \
+  CONFIG.S_AXIS_CONFIG.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_CONFIG.PHASE {0.0} \
+  CONFIG.S_AXIS_CONFIG.TDATA_NUM_BYTES {6} \
+  CONFIG.S_AXIS_CONFIG.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TID_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.S_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.S_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.S_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_DATA.PHASE {0.0} \
+  CONFIG.S_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.S_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TUSER_WIDTH {0} \
+  CONFIG.aclk_intf.ASSOCIATED_BUSIF {S_AXIS_CONFIG:M_AXIS_DATA:M_AXIS_STATUS:S_AXIS_DATA} \
+  CONFIG.aclk_intf.ASSOCIATED_CLKEN {aclken} \
+  CONFIG.aclk_intf.ASSOCIATED_PORT {} \
+  CONFIG.aclk_intf.ASSOCIATED_RESET {aresetn} \
+  CONFIG.aclk_intf.CLK_DOMAIN {} \
+  CONFIG.aclk_intf.FREQ_HZ {100000000} \
+  CONFIG.aclk_intf.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.aclk_intf.INSERT_VIP {0} \
+  CONFIG.aclk_intf.PHASE {0.0} \
+  CONFIG.aclken {false} \
+  CONFIG.aclken_intf.POLARITY {ACTIVE_HIGH} \
+  CONFIG.aresetn {true} \
+  CONFIG.aresetn_intf.INSERT_VIP {0} \
+  CONFIG.aresetn_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.butterfly_type {use_xtremedsp_slices} \
+  CONFIG.channels {1} \
+  CONFIG.complex_mult_type {use_mults_performance} \
+  CONFIG.cyclic_prefix_insertion {false} \
+  CONFIG.data_format {fixed_point} \
+  CONFIG.event_data_in_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_in_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_data_out_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_out_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_fft_overflow_intf.PortWidth {1} \
+  CONFIG.event_fft_overflow_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_frame_started_intf.PortWidth {1} \
+  CONFIG.event_frame_started_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_status_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_status_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_missing_intf.PortWidth {1} \
+  CONFIG.event_tlast_missing_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_unexpected_intf.PortWidth {1} \
+  CONFIG.event_tlast_unexpected_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.implementation_options {pipelined_streaming_io} \
+  CONFIG.input_width {16} \
+  CONFIG.memory_options_data {block_ram} \
+  CONFIG.memory_options_hybrid {false} \
+  CONFIG.memory_options_phase_factors {block_ram} \
+  CONFIG.memory_options_reorder {block_ram} \
+  CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors {9} \
+  CONFIG.output_ordering {bit_reversed_order} \
+  CONFIG.ovflo {true} \
+  CONFIG.phase_factor_width {24} \
+  CONFIG.rounding_modes {convergent_rounding} \
+  CONFIG.run_time_configurable_transform_length {true} \
+  CONFIG.scaling_options {scaled} \
+  CONFIG.super_sample_rates {1} \
+  CONFIG.systolicfft_inv {false} \
+  CONFIG.target_clock_frequency {250} \
+  CONFIG.target_data_throughput {123} \
+  CONFIG.throttle_scheme {nonrealtime} \
+  CONFIG.transform_length {65536} \
+  CONFIG.xk_index {true} " [get_ips xfft_64k_16b]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:19 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'xfft_4k_16b'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of xfft_4k_16b (xilinx.com:ip:xfft:9.1) from (Rev. 6) to (Rev. 12)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+An attempt to modify the value of disabled parameter 'target_data_throughput' from '50' to '123' has been ignored for IP 'xfft_4k_16b'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:xfft:9.1 -user_name xfft_4k_16b
+set_property -dict "\
+  CONFIG.Component_Name {xfft_4k_16b} \
+  CONFIG.M_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.M_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.M_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.M_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_DATA.PHASE {0.0} \
+  CONFIG.M_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.M_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TUSER_WIDTH {24} \
+  CONFIG.M_AXIS_STATUS.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_STATUS.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_STATUS.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TLAST {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TREADY {1} \
+  CONFIG.M_AXIS_STATUS.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_STATUS.INSERT_VIP {0} \
+  CONFIG.M_AXIS_STATUS.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_STATUS.PHASE {0.0} \
+  CONFIG.M_AXIS_STATUS.TDATA_NUM_BYTES {1} \
+  CONFIG.M_AXIS_STATUS.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TID_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_CONFIG.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_CONFIG.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TLAST {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TREADY {1} \
+  CONFIG.S_AXIS_CONFIG.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_CONFIG.INSERT_VIP {0} \
+  CONFIG.S_AXIS_CONFIG.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_CONFIG.PHASE {0.0} \
+  CONFIG.S_AXIS_CONFIG.TDATA_NUM_BYTES {5} \
+  CONFIG.S_AXIS_CONFIG.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TID_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.S_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.S_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.S_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_DATA.PHASE {0.0} \
+  CONFIG.S_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.S_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TUSER_WIDTH {0} \
+  CONFIG.aclk_intf.ASSOCIATED_BUSIF {S_AXIS_CONFIG:M_AXIS_DATA:M_AXIS_STATUS:S_AXIS_DATA} \
+  CONFIG.aclk_intf.ASSOCIATED_CLKEN {aclken} \
+  CONFIG.aclk_intf.ASSOCIATED_PORT {} \
+  CONFIG.aclk_intf.ASSOCIATED_RESET {aresetn} \
+  CONFIG.aclk_intf.CLK_DOMAIN {} \
+  CONFIG.aclk_intf.FREQ_HZ {100000000} \
+  CONFIG.aclk_intf.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.aclk_intf.INSERT_VIP {0} \
+  CONFIG.aclk_intf.PHASE {0.0} \
+  CONFIG.aclken {false} \
+  CONFIG.aclken_intf.POLARITY {ACTIVE_HIGH} \
+  CONFIG.aresetn {true} \
+  CONFIG.aresetn_intf.INSERT_VIP {0} \
+  CONFIG.aresetn_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.butterfly_type {use_xtremedsp_slices} \
+  CONFIG.channels {1} \
+  CONFIG.complex_mult_type {use_mults_performance} \
+  CONFIG.cyclic_prefix_insertion {false} \
+  CONFIG.data_format {fixed_point} \
+  CONFIG.event_data_in_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_in_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_data_out_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_out_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_fft_overflow_intf.PortWidth {1} \
+  CONFIG.event_fft_overflow_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_frame_started_intf.PortWidth {1} \
+  CONFIG.event_frame_started_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_status_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_status_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_missing_intf.PortWidth {1} \
+  CONFIG.event_tlast_missing_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_unexpected_intf.PortWidth {1} \
+  CONFIG.event_tlast_unexpected_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.implementation_options {pipelined_streaming_io} \
+  CONFIG.input_width {16} \
+  CONFIG.memory_options_data {block_ram} \
+  CONFIG.memory_options_hybrid {false} \
+  CONFIG.memory_options_phase_factors {block_ram} \
+  CONFIG.memory_options_reorder {block_ram} \
+  CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors {5} \
+  CONFIG.output_ordering {bit_reversed_order} \
+  CONFIG.ovflo {true} \
+  CONFIG.phase_factor_width {24} \
+  CONFIG.rounding_modes {convergent_rounding} \
+  CONFIG.run_time_configurable_transform_length {true} \
+  CONFIG.scaling_options {scaled} \
+  CONFIG.super_sample_rates {1} \
+  CONFIG.systolicfft_inv {false} \
+  CONFIG.target_clock_frequency {250} \
+  CONFIG.target_data_throughput {123} \
+  CONFIG.throttle_scheme {nonrealtime} \
+  CONFIG.transform_length {4096} \
+  CONFIG.xk_index {true} " [get_ips xfft_4k_16b]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:17 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'xfft_32k_16b'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of xfft_32k_16b (xilinx.com:ip:xfft:9.1) from (Rev. 6) to (Rev. 12)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+An attempt to modify the value of disabled parameter 'target_data_throughput' from '50' to '123' has been ignored for IP 'xfft_32k_16b'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:xfft:9.1 -user_name xfft_32k_16b
+set_property -dict "\
+  CONFIG.Component_Name {xfft_32k_16b} \
+  CONFIG.M_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.M_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.M_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.M_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_DATA.PHASE {0.0} \
+  CONFIG.M_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.M_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TUSER_WIDTH {24} \
+  CONFIG.M_AXIS_STATUS.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_STATUS.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_STATUS.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TLAST {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TREADY {1} \
+  CONFIG.M_AXIS_STATUS.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_STATUS.INSERT_VIP {0} \
+  CONFIG.M_AXIS_STATUS.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_STATUS.PHASE {0.0} \
+  CONFIG.M_AXIS_STATUS.TDATA_NUM_BYTES {1} \
+  CONFIG.M_AXIS_STATUS.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TID_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_CONFIG.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_CONFIG.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TLAST {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TREADY {1} \
+  CONFIG.S_AXIS_CONFIG.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_CONFIG.INSERT_VIP {0} \
+  CONFIG.S_AXIS_CONFIG.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_CONFIG.PHASE {0.0} \
+  CONFIG.S_AXIS_CONFIG.TDATA_NUM_BYTES {6} \
+  CONFIG.S_AXIS_CONFIG.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TID_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.S_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.S_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.S_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_DATA.PHASE {0.0} \
+  CONFIG.S_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.S_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TUSER_WIDTH {0} \
+  CONFIG.aclk_intf.ASSOCIATED_BUSIF {S_AXIS_CONFIG:M_AXIS_DATA:M_AXIS_STATUS:S_AXIS_DATA} \
+  CONFIG.aclk_intf.ASSOCIATED_CLKEN {aclken} \
+  CONFIG.aclk_intf.ASSOCIATED_PORT {} \
+  CONFIG.aclk_intf.ASSOCIATED_RESET {aresetn} \
+  CONFIG.aclk_intf.CLK_DOMAIN {} \
+  CONFIG.aclk_intf.FREQ_HZ {100000000} \
+  CONFIG.aclk_intf.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.aclk_intf.INSERT_VIP {0} \
+  CONFIG.aclk_intf.PHASE {0.0} \
+  CONFIG.aclken {false} \
+  CONFIG.aclken_intf.POLARITY {ACTIVE_HIGH} \
+  CONFIG.aresetn {true} \
+  CONFIG.aresetn_intf.INSERT_VIP {0} \
+  CONFIG.aresetn_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.butterfly_type {use_xtremedsp_slices} \
+  CONFIG.channels {1} \
+  CONFIG.complex_mult_type {use_mults_performance} \
+  CONFIG.cyclic_prefix_insertion {false} \
+  CONFIG.data_format {fixed_point} \
+  CONFIG.event_data_in_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_in_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_data_out_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_out_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_fft_overflow_intf.PortWidth {1} \
+  CONFIG.event_fft_overflow_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_frame_started_intf.PortWidth {1} \
+  CONFIG.event_frame_started_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_status_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_status_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_missing_intf.PortWidth {1} \
+  CONFIG.event_tlast_missing_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_unexpected_intf.PortWidth {1} \
+  CONFIG.event_tlast_unexpected_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.implementation_options {pipelined_streaming_io} \
+  CONFIG.input_width {16} \
+  CONFIG.memory_options_data {block_ram} \
+  CONFIG.memory_options_hybrid {false} \
+  CONFIG.memory_options_phase_factors {block_ram} \
+  CONFIG.memory_options_reorder {block_ram} \
+  CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors {8} \
+  CONFIG.output_ordering {bit_reversed_order} \
+  CONFIG.ovflo {true} \
+  CONFIG.phase_factor_width {24} \
+  CONFIG.rounding_modes {convergent_rounding} \
+  CONFIG.run_time_configurable_transform_length {true} \
+  CONFIG.scaling_options {scaled} \
+  CONFIG.super_sample_rates {1} \
+  CONFIG.systolicfft_inv {false} \
+  CONFIG.target_clock_frequency {250} \
+  CONFIG.target_data_throughput {123} \
+  CONFIG.throttle_scheme {nonrealtime} \
+  CONFIG.transform_length {32768} \
+  CONFIG.xk_index {true} " [get_ips xfft_32k_16b]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:15 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'xfft_2k_16b'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of xfft_2k_16b (xilinx.com:ip:xfft:9.1) from (Rev. 6) to (Rev. 12)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+An attempt to modify the value of disabled parameter 'target_data_throughput' from '50' to '123' has been ignored for IP 'xfft_2k_16b'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:xfft:9.1 -user_name xfft_2k_16b
+set_property -dict "\
+  CONFIG.Component_Name {xfft_2k_16b} \
+  CONFIG.M_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.M_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.M_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.M_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_DATA.PHASE {0.0} \
+  CONFIG.M_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.M_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TUSER_WIDTH {24} \
+  CONFIG.M_AXIS_STATUS.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_STATUS.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_STATUS.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TLAST {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TREADY {1} \
+  CONFIG.M_AXIS_STATUS.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_STATUS.INSERT_VIP {0} \
+  CONFIG.M_AXIS_STATUS.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_STATUS.PHASE {0.0} \
+  CONFIG.M_AXIS_STATUS.TDATA_NUM_BYTES {1} \
+  CONFIG.M_AXIS_STATUS.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TID_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_CONFIG.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_CONFIG.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TLAST {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TREADY {1} \
+  CONFIG.S_AXIS_CONFIG.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_CONFIG.INSERT_VIP {0} \
+  CONFIG.S_AXIS_CONFIG.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_CONFIG.PHASE {0.0} \
+  CONFIG.S_AXIS_CONFIG.TDATA_NUM_BYTES {5} \
+  CONFIG.S_AXIS_CONFIG.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TID_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.S_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.S_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.S_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_DATA.PHASE {0.0} \
+  CONFIG.S_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.S_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TUSER_WIDTH {0} \
+  CONFIG.aclk_intf.ASSOCIATED_BUSIF {S_AXIS_CONFIG:M_AXIS_DATA:M_AXIS_STATUS:S_AXIS_DATA} \
+  CONFIG.aclk_intf.ASSOCIATED_CLKEN {aclken} \
+  CONFIG.aclk_intf.ASSOCIATED_PORT {} \
+  CONFIG.aclk_intf.ASSOCIATED_RESET {aresetn} \
+  CONFIG.aclk_intf.CLK_DOMAIN {} \
+  CONFIG.aclk_intf.FREQ_HZ {100000000} \
+  CONFIG.aclk_intf.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.aclk_intf.INSERT_VIP {0} \
+  CONFIG.aclk_intf.PHASE {0.0} \
+  CONFIG.aclken {false} \
+  CONFIG.aclken_intf.POLARITY {ACTIVE_HIGH} \
+  CONFIG.aresetn {true} \
+  CONFIG.aresetn_intf.INSERT_VIP {0} \
+  CONFIG.aresetn_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.butterfly_type {use_xtremedsp_slices} \
+  CONFIG.channels {1} \
+  CONFIG.complex_mult_type {use_mults_performance} \
+  CONFIG.cyclic_prefix_insertion {false} \
+  CONFIG.data_format {fixed_point} \
+  CONFIG.event_data_in_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_in_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_data_out_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_out_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_fft_overflow_intf.PortWidth {1} \
+  CONFIG.event_fft_overflow_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_frame_started_intf.PortWidth {1} \
+  CONFIG.event_frame_started_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_status_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_status_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_missing_intf.PortWidth {1} \
+  CONFIG.event_tlast_missing_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_unexpected_intf.PortWidth {1} \
+  CONFIG.event_tlast_unexpected_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.implementation_options {pipelined_streaming_io} \
+  CONFIG.input_width {16} \
+  CONFIG.memory_options_data {block_ram} \
+  CONFIG.memory_options_hybrid {false} \
+  CONFIG.memory_options_phase_factors {block_ram} \
+  CONFIG.memory_options_reorder {block_ram} \
+  CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors {4} \
+  CONFIG.output_ordering {bit_reversed_order} \
+  CONFIG.ovflo {true} \
+  CONFIG.phase_factor_width {24} \
+  CONFIG.rounding_modes {convergent_rounding} \
+  CONFIG.run_time_configurable_transform_length {true} \
+  CONFIG.scaling_options {scaled} \
+  CONFIG.super_sample_rates {1} \
+  CONFIG.systolicfft_inv {false} \
+  CONFIG.target_clock_frequency {250} \
+  CONFIG.target_data_throughput {123} \
+  CONFIG.throttle_scheme {nonrealtime} \
+  CONFIG.transform_length {2048} \
+  CONFIG.xk_index {true} " [get_ips xfft_2k_16b]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:13 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'xfft_1k_16b'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of xfft_1k_16b (xilinx.com:ip:xfft:9.1) from (Rev. 6) to (Rev. 12)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+An attempt to modify the value of disabled parameter 'target_data_throughput' from '50' to '123' has been ignored for IP 'xfft_1k_16b'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:xfft:9.1 -user_name xfft_1k_16b
+set_property -dict "\
+  CONFIG.Component_Name {xfft_1k_16b} \
+  CONFIG.M_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.M_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.M_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.M_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_DATA.PHASE {0.0} \
+  CONFIG.M_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.M_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TUSER_WIDTH {24} \
+  CONFIG.M_AXIS_STATUS.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_STATUS.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_STATUS.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TLAST {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TREADY {1} \
+  CONFIG.M_AXIS_STATUS.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_STATUS.INSERT_VIP {0} \
+  CONFIG.M_AXIS_STATUS.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_STATUS.PHASE {0.0} \
+  CONFIG.M_AXIS_STATUS.TDATA_NUM_BYTES {1} \
+  CONFIG.M_AXIS_STATUS.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TID_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_CONFIG.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_CONFIG.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TLAST {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TREADY {1} \
+  CONFIG.S_AXIS_CONFIG.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_CONFIG.INSERT_VIP {0} \
+  CONFIG.S_AXIS_CONFIG.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_CONFIG.PHASE {0.0} \
+  CONFIG.S_AXIS_CONFIG.TDATA_NUM_BYTES {5} \
+  CONFIG.S_AXIS_CONFIG.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TID_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.S_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.S_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.S_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_DATA.PHASE {0.0} \
+  CONFIG.S_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.S_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TUSER_WIDTH {0} \
+  CONFIG.aclk_intf.ASSOCIATED_BUSIF {S_AXIS_CONFIG:M_AXIS_DATA:M_AXIS_STATUS:S_AXIS_DATA} \
+  CONFIG.aclk_intf.ASSOCIATED_CLKEN {aclken} \
+  CONFIG.aclk_intf.ASSOCIATED_PORT {} \
+  CONFIG.aclk_intf.ASSOCIATED_RESET {aresetn} \
+  CONFIG.aclk_intf.CLK_DOMAIN {} \
+  CONFIG.aclk_intf.FREQ_HZ {100000000} \
+  CONFIG.aclk_intf.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.aclk_intf.INSERT_VIP {0} \
+  CONFIG.aclk_intf.PHASE {0.0} \
+  CONFIG.aclken {false} \
+  CONFIG.aclken_intf.POLARITY {ACTIVE_HIGH} \
+  CONFIG.aresetn {true} \
+  CONFIG.aresetn_intf.INSERT_VIP {0} \
+  CONFIG.aresetn_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.butterfly_type {use_xtremedsp_slices} \
+  CONFIG.channels {1} \
+  CONFIG.complex_mult_type {use_mults_performance} \
+  CONFIG.cyclic_prefix_insertion {false} \
+  CONFIG.data_format {fixed_point} \
+  CONFIG.event_data_in_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_in_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_data_out_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_out_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_fft_overflow_intf.PortWidth {1} \
+  CONFIG.event_fft_overflow_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_frame_started_intf.PortWidth {1} \
+  CONFIG.event_frame_started_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_status_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_status_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_missing_intf.PortWidth {1} \
+  CONFIG.event_tlast_missing_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_unexpected_intf.PortWidth {1} \
+  CONFIG.event_tlast_unexpected_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.implementation_options {pipelined_streaming_io} \
+  CONFIG.input_width {16} \
+  CONFIG.memory_options_data {block_ram} \
+  CONFIG.memory_options_hybrid {false} \
+  CONFIG.memory_options_phase_factors {block_ram} \
+  CONFIG.memory_options_reorder {block_ram} \
+  CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors {3} \
+  CONFIG.output_ordering {bit_reversed_order} \
+  CONFIG.ovflo {true} \
+  CONFIG.phase_factor_width {24} \
+  CONFIG.rounding_modes {convergent_rounding} \
+  CONFIG.run_time_configurable_transform_length {true} \
+  CONFIG.scaling_options {scaled} \
+  CONFIG.super_sample_rates {1} \
+  CONFIG.systolicfft_inv {false} \
+  CONFIG.target_clock_frequency {250} \
+  CONFIG.target_data_throughput {123} \
+  CONFIG.throttle_scheme {nonrealtime} \
+  CONFIG.transform_length {1024} \
+  CONFIG.xk_index {true} " [get_ips xfft_1k_16b]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:12 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'xfft_16k_16b'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of xfft_16k_16b (xilinx.com:ip:xfft:9.1) from (Rev. 6) to (Rev. 12)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+An attempt to modify the value of disabled parameter 'target_data_throughput' from '50' to '123' has been ignored for IP 'xfft_16k_16b'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:xfft:9.1 -user_name xfft_16k_16b
+set_property -dict "\
+  CONFIG.Component_Name {xfft_16k_16b} \
+  CONFIG.M_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.M_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.M_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.M_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_DATA.PHASE {0.0} \
+  CONFIG.M_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.M_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.M_AXIS_DATA.TUSER_WIDTH {24} \
+  CONFIG.M_AXIS_STATUS.CLK_DOMAIN {} \
+  CONFIG.M_AXIS_STATUS.FREQ_HZ {100000000} \
+  CONFIG.M_AXIS_STATUS.HAS_TKEEP {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TLAST {0} \
+  CONFIG.M_AXIS_STATUS.HAS_TREADY {1} \
+  CONFIG.M_AXIS_STATUS.HAS_TSTRB {0} \
+  CONFIG.M_AXIS_STATUS.INSERT_VIP {0} \
+  CONFIG.M_AXIS_STATUS.LAYERED_METADATA {undef} \
+  CONFIG.M_AXIS_STATUS.PHASE {0.0} \
+  CONFIG.M_AXIS_STATUS.TDATA_NUM_BYTES {1} \
+  CONFIG.M_AXIS_STATUS.TDEST_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TID_WIDTH {0} \
+  CONFIG.M_AXIS_STATUS.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_CONFIG.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_CONFIG.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TLAST {0} \
+  CONFIG.S_AXIS_CONFIG.HAS_TREADY {1} \
+  CONFIG.S_AXIS_CONFIG.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_CONFIG.INSERT_VIP {0} \
+  CONFIG.S_AXIS_CONFIG.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_CONFIG.PHASE {0.0} \
+  CONFIG.S_AXIS_CONFIG.TDATA_NUM_BYTES {5} \
+  CONFIG.S_AXIS_CONFIG.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TID_WIDTH {0} \
+  CONFIG.S_AXIS_CONFIG.TUSER_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.CLK_DOMAIN {} \
+  CONFIG.S_AXIS_DATA.FREQ_HZ {100000000} \
+  CONFIG.S_AXIS_DATA.HAS_TKEEP {0} \
+  CONFIG.S_AXIS_DATA.HAS_TLAST {1} \
+  CONFIG.S_AXIS_DATA.HAS_TREADY {1} \
+  CONFIG.S_AXIS_DATA.HAS_TSTRB {0} \
+  CONFIG.S_AXIS_DATA.INSERT_VIP {0} \
+  CONFIG.S_AXIS_DATA.LAYERED_METADATA {undef} \
+  CONFIG.S_AXIS_DATA.PHASE {0.0} \
+  CONFIG.S_AXIS_DATA.TDATA_NUM_BYTES {4} \
+  CONFIG.S_AXIS_DATA.TDEST_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TID_WIDTH {0} \
+  CONFIG.S_AXIS_DATA.TUSER_WIDTH {0} \
+  CONFIG.aclk_intf.ASSOCIATED_BUSIF {S_AXIS_CONFIG:M_AXIS_DATA:M_AXIS_STATUS:S_AXIS_DATA} \
+  CONFIG.aclk_intf.ASSOCIATED_CLKEN {aclken} \
+  CONFIG.aclk_intf.ASSOCIATED_PORT {} \
+  CONFIG.aclk_intf.ASSOCIATED_RESET {aresetn} \
+  CONFIG.aclk_intf.CLK_DOMAIN {} \
+  CONFIG.aclk_intf.FREQ_HZ {100000000} \
+  CONFIG.aclk_intf.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.aclk_intf.INSERT_VIP {0} \
+  CONFIG.aclk_intf.PHASE {0.0} \
+  CONFIG.aclken {false} \
+  CONFIG.aclken_intf.POLARITY {ACTIVE_HIGH} \
+  CONFIG.aresetn {true} \
+  CONFIG.aresetn_intf.INSERT_VIP {0} \
+  CONFIG.aresetn_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.butterfly_type {use_xtremedsp_slices} \
+  CONFIG.channels {1} \
+  CONFIG.complex_mult_type {use_mults_performance} \
+  CONFIG.cyclic_prefix_insertion {false} \
+  CONFIG.data_format {fixed_point} \
+  CONFIG.event_data_in_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_in_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_data_out_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_data_out_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_fft_overflow_intf.PortWidth {1} \
+  CONFIG.event_fft_overflow_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_frame_started_intf.PortWidth {1} \
+  CONFIG.event_frame_started_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_status_channel_halt_intf.PortWidth {1} \
+  CONFIG.event_status_channel_halt_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_missing_intf.PortWidth {1} \
+  CONFIG.event_tlast_missing_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.event_tlast_unexpected_intf.PortWidth {1} \
+  CONFIG.event_tlast_unexpected_intf.SENSITIVITY {EDGE_RISING} \
+  CONFIG.implementation_options {pipelined_streaming_io} \
+  CONFIG.input_width {16} \
+  CONFIG.memory_options_data {block_ram} \
+  CONFIG.memory_options_hybrid {false} \
+  CONFIG.memory_options_phase_factors {block_ram} \
+  CONFIG.memory_options_reorder {block_ram} \
+  CONFIG.number_of_stages_using_block_ram_for_data_and_phase_factors {7} \
+  CONFIG.output_ordering {bit_reversed_order} \
+  CONFIG.ovflo {true} \
+  CONFIG.phase_factor_width {24} \
+  CONFIG.rounding_modes {convergent_rounding} \
+  CONFIG.run_time_configurable_transform_length {true} \
+  CONFIG.scaling_options {scaled} \
+  CONFIG.super_sample_rates {1} \
+  CONFIG.systolicfft_inv {false} \
+  CONFIG.target_clock_frequency {250} \
+  CONFIG.target_data_throughput {123} \
+  CONFIG.throttle_scheme {nonrealtime} \
+  CONFIG.transform_length {16384} \
+  CONFIG.xk_index {true} " [get_ips xfft_16k_16b]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:10 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'divide_uint32'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of divide_uint32 (xilinx.com:ip:div_gen:5.1) from (Rev. 18) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:10 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'divide_int32'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of divide_int32 (xilinx.com:ip:div_gen:5.1) from (Rev. 18) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:09 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'divide_int24'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of divide_int24 (xilinx.com:ip:div_gen:5.1) from (Rev. 18) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:09 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'divide_int16_int32'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of divide_int16_int32 (xilinx.com:ip:div_gen:5.1) from (Rev. 18) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:09 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'divide_int16'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of divide_int16 (xilinx.com:ip:div_gen:5.1) from (Rev. 18) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:09 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'dds_sin_cos_lut_only'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of dds_sin_cos_lut_only (xilinx.com:ip:dds_compiler:6.0) from (Rev. 21) to (Rev. 25)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:08 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'dds'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of dds (xilinx.com:ip:dds_compiler:6.0) from (Rev. 21) to (Rev. 25)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:08 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'cordic_rotator24'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of cordic_rotator24 (xilinx.com:ip:cordic:6.0) from (Rev. 17) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:08 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'cordic_rotator'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of cordic_rotator (xilinx.com:ip:cordic:6.0) from (Rev. 17) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:08 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'cordic_rotate_int24_int16'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of cordic_rotate_int24_int16 (xilinx.com:ip:cordic:6.0) from (Rev. 17) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:08 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'cordic_rotate_int24'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of cordic_rotate_int24 (xilinx.com:ip:cordic:6.0) from (Rev. 17) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:07 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'complex_to_magphase_int32'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of complex_to_magphase_int32 (xilinx.com:ip:cordic:6.0) from (Rev. 17) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:07 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'complex_to_magphase_int17'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of complex_to_magphase_int17 (xilinx.com:ip:cordic:6.0) from (Rev. 17) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:07 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'complex_to_magphase_int16_int24'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of complex_to_magphase_int16_int24 (xilinx.com:ip:cordic:6.0) from (Rev. 17) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:07 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'complex_to_magphase'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of complex_to_magphase (xilinx.com:ip:cordic:6.0) from (Rev. 17) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:07 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'complex_multiplier_dds'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of complex_multiplier_dds (xilinx.com:ip:cmpy:6.0) from (Rev. 20) to (Rev. 24)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:06 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'complex_multiplier'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of complex_multiplier (xilinx.com:ip:cmpy:6.0) from (Rev. 20) to (Rev. 24)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:05 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'axi_hb47'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of axi_hb47 (xilinx.com:ip:fir_compiler:7.2) from (Rev. 76780) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:04 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'axi_hb31'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of axi_hb31 (xilinx.com:ip:fir_compiler:7.2) from (Rev. 76780) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Jun 18 09:24:03 2025
+| Host         : DESKTOP-EIGR673 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg676-2
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'axi_fft'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of axi_fft (xilinx.com:ip:xfft:9.1) from (Rev. 6) to (Rev. 12)
+
